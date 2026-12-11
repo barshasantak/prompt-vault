@@ -642,7 +642,6 @@ Files: `Logs/audit.log` (active) and `Logs/archive/audit-<first>-<last>-<stamp>.
 
 Open `PromptVault.xcodeproj` in **Xcode 15 or later** on macOS 14+; there are no packages to download. Run the unit tests with `cd Packages/PromptVaultCore && swift test` (or the *PromptVaultCore-Package* scheme in Xcode). `ARCHITECTURE.md` in the project describes the design in depth.
 
----
 
 ## 22. Glossary
 
