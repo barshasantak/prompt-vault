@@ -466,7 +466,7 @@ Yes. Keep the header block (or not: without it the file name becomes the title),
 
 | Message | Meaning / what to do |
 |---|---|
-| *Prompt Vault couldn't start* | The database couldn't be opened (disk full, permissions, or damage). Free up space or check the data folder's permissions. As a last resort restore a file from the `Backups` folder by hand (see [section 16-G](#g-backups-and-restore-internals)). |
+| *Prompt Vault couldn't start* | The database couldn't be opened (disk full, permissions, or damage). Free up space or check the data folder's permissions. As a last resort restore a file from the `Backups` folder by hand (see [section 19-G](#g-backups-and-restore-internals)). |
 | *A folder named “X” already exists here.* | Folder names must be unique within the same parent (case-insensitive). |
 | *There are no prompts to export.* | The selection (for example an empty folder) contains no prompts. |
 | *Nothing new to import* | Everything in the files already exists in your library. |
