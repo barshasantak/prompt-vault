@@ -57,7 +57,7 @@ Your prompts hold your workflows, your ideas, and your hard-won refinements. Pro
 | Never lose your work | Automatic daily backups, one-click **Restore** with an automatic safety net |
 | Trust your history | A tamper-evident **audit log** you can verify at any time |
 
-**Privacy in one sentence:** Prompt Vault has no account, no cloud, no analytics and makes no network connections; your data lives in one folder on your Mac (see [section 14](#14-where-your-data-lives-privacy-and-moving-to-a-new-mac)).
+**Privacy in one sentence:** Prompt Vault has no account, no cloud, no analytics and makes no network connections; your data lives in one folder on your Mac (see [section 17](#17-where-your-data-lives-privacy-and-moving-to-a-new-mac)).
 
 
 ## 5. Installing and first launch
@@ -67,7 +67,7 @@ Your prompts hold your workflows, your ideas, and your hard-won refinements. Pro
 1. Drag **Prompt Vault** into your **Applications** folder (or run it from where you were given it).
 2. Open it. If macOS says the app can't be opened because the developer can't be verified (this happens with apps not distributed through the App Store), open **System Settings ▸ Privacy & Security**, scroll to the message about Prompt Vault, and click **Open Anyway**. You only need to do this once.
 3. On first launch the app creates its data folder and takes its first backup automatically.
-4. You may see a macOS prompt about **Keychain** access. Prompt Vault stores a small integrity marker for its audit log there (see [section 11](#11-the-audit-log)). Choose **Always Allow**. If you choose Deny, the app still works, and Settings ▸ Audit Logs will show a warning.
+4. You may see a macOS prompt about **Keychain** access. Prompt Vault stores a small integrity marker for its audit log there (see [section 14](#14-the-audit-log)). Choose **Always Allow**. If you choose Deny, the app still works, and Settings ▸ Audit Logs will show a warning.
 
 > **Closing the window quits the app.** Backups run while Prompt Vault is open, so leaving it open (or opening it regularly) keeps your backups current.
 
@@ -159,13 +159,13 @@ Click the **Duplicate** icon, press **⌘D**, or right-click ▸ **Duplicate**.
 
 Click the **trash** icon, right-click ▸ **Delete…**, or choose **Prompt ▸ Delete Prompt…**. Confirm in the dialog.
 
-Deleting can't be undone inside the app, so if you delete something by mistake, [restore a backup](#10-backups-and-restore) that was made before the deletion. A tag that no remaining prompt uses is removed automatically.
+Deleting can't be undone inside the app, so if you delete something by mistake, [restore a backup](#13-backups-and-restore) that was made before the deletion. A tag that no remaining prompt uses is removed automatically.
 
 ### Size bar: words, characters, ~tokens
 
 At the bottom of the detail pane (while viewing or editing) you'll see **Words**, **Characters** and **~Tokens**, updating as you type.
 
-- **Tokens are an estimate.** Different AI models split text differently; expect roughly ±25 %. The formula is in [section 16](#f-token-estimate).
+- **Tokens are an estimate.** Different AI models split text differently; expect roughly ±25 %. The formula is in [section 21](#f-token-estimate).
 - A **Large prompt** badge (orange) appears at about **4,000** estimated tokens and a **Very large prompt** badge (red) at about **32,000**. Hover over the badge for the explanation: it may not fit smaller context windows and can be costly to paste into an API playground.
 
 
@@ -365,7 +365,7 @@ Prompt Vault keeps a private, **tamper-evident** diary of what happened in your 
 **Reading the result of Verify Log Integrity**
 
 - ✅ *"Chain intact: N entries across M files verified."*: nothing has been altered.
-- ❌ *"Tampering or corruption detected"*: each problem is listed (see [the table in section 15](#verification-findings)).
+- ❌ *"Tampering or corruption detected"*: each problem is listed (see [the table in section 18](#verification-findings)).
 - ⚠️ A warning about a missing **secure checkpoint** means the Keychain marker couldn't be found. The log itself may be fine, but removal of the newest entries can't be ruled out.
 
 > The audit log is **tamper-evident, not tamper-proof**. It reliably reveals changes, but someone with full control of both your files and your Keychain could in theory forge history. For personal use that's the right trade-off.
@@ -444,7 +444,7 @@ Delete the app. Your data stays in the folder above until you delete it. To remo
 Check what's selected in the sidebar and whether a tag filter or a search is active: they combine. Select **All Prompts**, click **Clear** next to *Tags*, and clear the search box.
 
 **Search doesn't find a word I know is there.**
-Search matches the *start* of words ("summ" finds "summary", but "mary" doesn't) and is limited to the current sidebar selection (see [section 7](#7-finding-prompts)).
+Search matches the *start* of words ("summ" finds "summary", but "mary" doesn't) and is limited to the current sidebar selection (see [section 10](#10-finding-prompts)).
 
 **Delete didn't seem to work.**
 After confirming **Delete**, the prompt leaves the list immediately. If you're looking at *Pinned*, *Most Used* or *Recently Used*, check *All Prompts* too. If a delete fails, a message appears at the bottom of the window.
@@ -475,7 +475,7 @@ Yes. Keep the header block (or not: without it the file name becomes the title),
 | *A folder named “X” already exists here.* | Folder names must be unique within the same parent (case-insensitive). |
 | *There are no prompts to export.* | The selection (for example an empty folder) contains no prompts. |
 | *Nothing new to import* | Everything in the files already exists in your library. |
-| *N files skipped: file — reason* | See import reasons in [section 9](#import). |
+| *N files skipped: file — reason* | See import reasons in [section 12](#import). |
 | *Save or cancel the edit that's open in the main window first. A restore would discard it.* | Finish or cancel your edit, then restore again. |
 | *The backup's checksum doesn't match (file modified or corrupt). Nothing was changed.* | The backup file was altered or damaged. Use a different backup. |
 | *This backup has no checksum file, so it can't be verified. Nothing was changed.* | Put the matching `.sha256` file next to the backup. |
@@ -637,10 +637,6 @@ Files: `Logs/audit.log` (active) and `Logs/archive/audit-<first>-<last>-<stamp>.
 | Import: file size / files per import | 5 MB / 10,000 |
 | Import: accepted | `.md`, `.markdown`, `.txt`, `.json` (Prompt Vault bundle) |
 | Large / Very large prompt badge | ≈ 4,000 / ≈ 32,000 estimated tokens |
-
-### J. Building from source (developers)
-
-Open `PromptVault.xcodeproj` in **Xcode 15 or later** on macOS 14+; there are no packages to download. Run the unit tests with `cd Packages/PromptVaultCore && swift test` (or the *PromptVaultCore-Package* scheme in Xcode). `ARCHITECTURE.md` in the project describes the design in depth.
 
 
 ## 22. Glossary
