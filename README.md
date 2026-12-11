@@ -1,6 +1,6 @@
-## PROMPT-VAULT
+## prompt-vault
 
-![Prompt-Vault](https://raw.githubusercontent.com/barshasantak/prompt-vault/main/images/promptvault_128.png)
+![prompt-vault](https://raw.githubusercontent.com/barshasantak/prompt-vault/main/images/promptvault_128.png)
 
 Prompt Vault is the fast, private command centre for the prompts you rely on every day. Built to give your best prompts a dedicated home on your Mac, it helps you capture your ideas once, keep them neatly structured, and put them to work the moment you need them—with no cloud, no clutter, and nothing slowing down your workflow.
 
