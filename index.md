@@ -59,6 +59,8 @@ _Give your prompts the fast, private home they deserve. Write once. Find instant
 
 **Requirements:** a Mac running **macOS 14 Sonoma or later**. No other software is needed.
 
+![Start](https://raw.githubusercontent.com/barshasantak/prompt-vault/main/images/prompt-vault-01-start.png)
+
 1. Drag **Prompt Vault** into your **Applications** folder (or run it from where you were given it).
 2. Open it. If macOS says the app can't be opened because the developer can't be verified (this happens with apps not distributed through the App Store), open **System Settings ▸ Privacy & Security**, scroll to the message about Prompt Vault, and click **Open Anyway**. You only need to do this once.
 3. On first launch the app creates its data folder and takes its first backup automatically.
@@ -69,35 +71,21 @@ _Give your prompts the fast, private home they deserve. Write once. Find instant
 
 ## 6. Quick start (5 minutes)
 
+![New](https://raw.githubusercontent.com/barshasantak/prompt-vault/main/images/prompt-vault-04-newprompt.png)
+
 1. **Create a prompt:** press **⌘N**, type a title and the prompt text. Optionally add tags and choose a folder.
 2. **Save:** press **⌘S**.
 3. **Copy it:** press **⇧⌘C** (or click **Copy**). A "Copied!" badge appears; paste anywhere.
 4. **Keep it handy:** click the **star** to pin it. Pinned prompts live under **Pinned** at the top of the sidebar.
 5. **Find it later:** press **⌘K** and type a few letters of the title, a word from the text, or a tag.
 
+
 That's the whole loop. The rest of this guide covers each part in detail.
 
 
 ## 7. The window at a glance
 
-```
-┌───────────────┬──────────────────────┬─────────────────────────────────────────────┐
-│  SIDEBAR      │  PROMPT LIST         │  DETAIL        [🔍 Search …  ⌘K]  ⬆▾  ✎     │
-│               │                      │  Copy  Edit  Save   ☆  ⧉  🗑                │
-│ Quick Access  │  Title               │                                             │
-│  ★ Pinned     │  preview text…       │  Title                                      │
-│  🔥 Most Used  │  Dec 9 · Copied 4×   │  📁 Work › Clients · Updated … · Copied 4×  │
-│  ⟲ Recently…  │                      │  [tag] [tag]                                │
-│ Library       │  Title               │  ┌───────────────────────────────────────┐  │
-│  All Prompts  │  preview text…       │  │ prompt text                           │  │
-│  Uncategorized│                      │  └───────────────────────────────────────┘  │
-│ Folders       │                      │  Words 128 │ Characters 742 │ ~Tokens 186   │
-│  📁 Work      │                      │                                             │
-│ Tags          │                      │                                             │
-│  # email   4  │                      │                                             │
-│ [New Folder]  │                      │                                             │
-└───────────────┴──────────────────────┴─────────────────────────────────────────────┘
-```
+![All Prompts](https://raw.githubusercontent.com/barshasantak/prompt-vault/main/images/prompt-vault-03-allprompts.png)
 
 - **Sidebar (left):** *Quick Access* (Pinned, Most Used, Recently Used), *Library* (All Prompts, Uncategorized), your **Folders**, and your **Tags** with counts. The **New Folder** button is at the bottom.
 - **Prompt list (middle):** the prompts in whatever you selected on the left, with a text preview, last-edited date and "Copied N×" when relevant. The window subtitle shows how many prompts are listed.
@@ -139,7 +127,10 @@ Click **Copy**, press **⇧⌘C**, or right-click a prompt ▸ **Copy Prompt**.
 
 ### Pin (favourite)
 
+![Pin](https://raw.githubusercontent.com/barshasantak/prompt-vault/main/images/prompt-vault-02-pinned.png)
+
 Click the **star** in the action bar, hover over a prompt in the list and click its star, right-click ▸ **Pin**, or press **⌥⌘P**. Pinned prompts show a filled yellow star and appear under **Pinned**.
+
 
 ### Duplicate (fork)
 
@@ -228,6 +219,8 @@ Most Used and Recently Used fill in as you copy prompts; until then they show "N
 
 Take your prompts anywhere, and bring existing ones in, without lock-in. The same menu serves both: click the **Import / Export** button at the top right. It's grouped under **Import** and **Export** headings.
 
+![Import Export](https://raw.githubusercontent.com/barshasantak/prompt-vault/main/images/prompt-vault-05-importexport.png)
+
 ### Export
 
 Choose what to export from the **Import / Export** menu (or **File ▸ Export**, or right-click):
@@ -293,6 +286,8 @@ Three ways:
 
 ### Automatic backups
 
+![Backups](https://raw.githubusercontent.com/barshasantak/prompt-vault/main/images/prompt-vault-06-backups.png)
+
 Prompt Vault backs up your library for you:
 
 - **When:** at launch (if the last backup is more than 24 hours old), **hourly checks** while the app is open, and right after your Mac **wakes from sleep**. So a day of sleep or time off is caught up as soon as you're back.
@@ -340,6 +335,8 @@ Good to know:
 ## 14. The audit log
 
 Prompt Vault keeps a private, **tamper-evident** diary of what happened in your library. It's most useful if you need to know *"has anything been changed behind my back?"*
+
+![Audit](https://raw.githubusercontent.com/barshasantak/prompt-vault/main/images/prompt-vault-07-audit.png)
 
 - Each entry is chained to the one before it with a cryptographic fingerprint (SHA-256). Editing, deleting or reordering any entry breaks the chain.
 - The newest fingerprint is also stored in your Mac's **Keychain** (item *PromptVault.audit*), so even deleting the end of the log, or replacing the whole log with a forged one, is detected.
