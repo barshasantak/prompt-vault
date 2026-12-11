@@ -17,20 +17,15 @@ _Give your prompts the fast, private home they deserve. Write once. Find instant
 
 ## 2. Why Prompt Vault?
 
-• Write Once, Reuse Effortlessly: 
-Stop starting from a blank page every time you open an AI tool. Save the prompts you come back to again and again, keep them in one dependable place, and build a personal prompt library you can rely on.
+• _Write Once, Reuse Effortlessly_: Stop starting from a blank page every time you open an AI tool. Save the prompts you come back to again and again, keep them in one dependable place, and build a personal prompt library you can rely on.
 
-• Organize with Folders and Tags: 
-Structure your library the way you think. Group your prompts into clear folders by project, topic, or workflow, and add tags so you can cross-reference and filter your collection effortlessly as it grows.
+• _Organize with Folders and Tags_: Structure your library the way you think. Group your prompts into clear folders by project, topic, or workflow, and add tags so you can cross-reference and filter your collection effortlessly as it grows.
 
-• Find Any Prompt in Milliseconds: 
-Built for speed from the ground up. Skip the endless scrolling through past chats or messy documents—find the exact prompt you need instantly and stay in your flow.
+• _Find Any Prompt in Milliseconds_: Built for speed from the ground up. Skip the endless scrolling through past chats or messy documents—find the exact prompt you need instantly and stay in your flow.
 
-• Copy with One Click: 
-When you need a prompt, every second counts. Copy any prompt straight to your clipboard with a single click and paste it directly into whichever tool or assistant you are using.
+• _Copy with One Click_: When you need a prompt, every second counts. Copy any prompt straight to your clipboard with a single click and paste it directly into whichever tool or assistant you are using.
 
-• 100% Local. Completely Private: 
-Your prompts hold your workflows, your ideas, and your hard-won refinements. Prompt Vault keeps everything stored 100% locally on your Mac. There is no cloud dependency and no unnecessary clutter—everything stays safely on your machine, completely under your control.
+• _100% Local. Completely Private_: Your prompts hold your workflows, your ideas, and your hard-won refinements. Prompt Vault keeps everything stored 100% locally on your Mac. There is no cloud dependency and no unnecessary clutter—everything stays safely on your machine, completely under your control.
 
 
 ## 3. Built for anyone who works with prompts on a daily basis
