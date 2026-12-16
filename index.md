@@ -170,14 +170,17 @@ Folders can contain other folders, to any depth.
 | Rename | Right-click ▸ **Rename…** |
 | Delete | Right-click ▸ **Delete…** |
 | Move a prompt into a folder | Edit the prompt and choose the **Folder** |
-
-![New Folder](https://raw.githubusercontent.com/barshasantak/prompt-vault/main/images/Prompt-Vault-10.png)
+ 
 
 - Selecting a folder shows its prompts **and those in all its subfolders**.
 - Folder names can be up to 120 characters and must be unique among siblings (ignoring upper/lower case).
 - **Deleting a folder never deletes prompts.** Its prompts and subfolders move up one level (to the parent folder, or to *Uncategorized*/the top level). If a moved subfolder's name would clash, it becomes "Name (2)".
 - **Uncategorized** shows prompts that aren't in any folder.
+- **New Folder** can be created by clicking on the new folder button
+ 
+![New Folder](https://raw.githubusercontent.com/barshasantak/prompt-vault/main/images/Prompt-Vault-10.png)
 
+ 
 ### Tags
 
 Tags are labels that cut across folders (for example `email`, `gpt`, `code-review`).
