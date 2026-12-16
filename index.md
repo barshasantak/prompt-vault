@@ -59,7 +59,7 @@ _Give your prompts the fast, private home they deserve. Write once. Find instant
 
 **Requirements:** a Mac running **macOS 14 Sonoma or later**. No other software is needed.
 
-![Start](https://raw.githubusercontent.com/barshasantak/prompt-vault/main/images/prompt-vault-01-start.png)
+![Pinned](https://raw.githubusercontent.com/barshasantak/prompt-vault/main/images/Prompt-Vault-02.png)
 
 1. Drag **Prompt Vault** into your **Applications** folder (or run it from where you were given it).
 2. Open it. If macOS says the app can't be opened because the developer can't be verified (this happens with apps not distributed through the App Store), open **System Settings ▸ Privacy & Security**, scroll to the message about Prompt Vault, and click **Open Anyway**. You only need to do this once.
@@ -71,7 +71,7 @@ _Give your prompts the fast, private home they deserve. Write once. Find instant
 
 ## 6. Quick start (5 minutes)
 
-![New](https://raw.githubusercontent.com/barshasantak/prompt-vault/main/images/prompt-vault-04-newprompt.png)
+![New](https://raw.githubusercontent.com/barshasantak/prompt-vault/main/images/Prompt-Vault-06.png)
 
 1. **Create a prompt:** press **⌘N**, type a title and the prompt text. Optionally add tags and choose a folder.
 2. **Save:** press **⌘S**.
@@ -85,7 +85,7 @@ That's the whole loop. The rest of this guide covers each part in detail.
 
 ## 7. The window at a glance
 
-![All Prompts](https://raw.githubusercontent.com/barshasantak/prompt-vault/main/images/prompt-vault-03-allprompts.png)
+![All Prompts](https://raw.githubusercontent.com/barshasantak/prompt-vault/main/images/Prompt-Vault-03.png)
 
 - **Sidebar (left):** *Quick Access* (Pinned, Most Used, Recently Used), *Library* (All Prompts, Uncategorized), your **Folders**, and your **Tags** with counts. The **New Folder** button is at the bottom.
 - **Prompt list (middle):** the prompts in whatever you selected on the left, with a text preview, last-edited date and "Copied N×" when relevant. The window subtitle shows how many prompts are listed.
@@ -127,7 +127,7 @@ Click **Copy**, press **⇧⌘C**, or right-click a prompt ▸ **Copy Prompt**.
 
 ### Pin (favourite)
 
-![Pin](https://raw.githubusercontent.com/barshasantak/prompt-vault/main/images/prompt-vault-02-pinned.png)
+![Pinned](https://raw.githubusercontent.com/barshasantak/prompt-vault/main/images/Prompt-Vault-01.png)
 
 Click the **star** in the action bar, hover over a prompt in the list and click its star, right-click ▸ **Pin**, or press **⌥⌘P**. Pinned prompts show a filled yellow star and appear under **Pinned**.
 
@@ -161,6 +161,8 @@ At the bottom of the detail pane (while viewing or editing) you'll see **Words**
 
 Folders can contain other folders, to any depth.
 
+![Folders](https://raw.githubusercontent.com/barshasantak/prompt-vault/main/images/Prompt-Vault-04.png)
+
 | Action | How |
 |---|---|
 | New folder | **New Folder** button at the bottom of the sidebar |
@@ -168,6 +170,8 @@ Folders can contain other folders, to any depth.
 | Rename | Right-click ▸ **Rename…** |
 | Delete | Right-click ▸ **Delete…** |
 | Move a prompt into a folder | Edit the prompt and choose the **Folder** |
+
+![New Folder](https://raw.githubusercontent.com/barshasantak/prompt-vault/main/images/Prompt-Vault-10.png)
 
 - Selecting a folder shows its prompts **and those in all its subfolders**.
 - Folder names can be up to 120 characters and must be unique among siblings (ignoring upper/lower case).
@@ -177,6 +181,8 @@ Folders can contain other folders, to any depth.
 ### Tags
 
 Tags are labels that cut across folders (for example `email`, `gpt`, `code-review`).
+
+![Tags](https://raw.githubusercontent.com/barshasantak/prompt-vault/main/images/Prompt-Vault-05.png)
 
 - In the editor, type a tag and press **Return** or type a **comma**. Click the **×** on a tag to remove it. A **Suggestions** row offers your most-used tags (and narrows as you type).
 - Tags ignore upper/lower case ("Email" and "email" are the same tag). A leading `#` is removed. A prompt can have **up to 20 tags**, each **up to 32 characters**.
@@ -219,7 +225,7 @@ Most Used and Recently Used fill in as you copy prompts; until then they show "N
 
 Take your prompts anywhere, and bring existing ones in, without lock-in. The same menu serves both: click the **Import / Export** button at the top right. It's grouped under **Import** and **Export** headings.
 
-![Import Export](https://raw.githubusercontent.com/barshasantak/prompt-vault/main/images/prompt-vault-05-importexport.png)
+![Import Export](https://raw.githubusercontent.com/barshasantak/prompt-vault/main/images/Prompt-Vault-09.png)
 
 ### Export
 
@@ -286,7 +292,7 @@ Three ways:
 
 ### Automatic backups
 
-![Backups](https://raw.githubusercontent.com/barshasantak/prompt-vault/main/images/prompt-vault-06-backups.png)
+![Backups](https://raw.githubusercontent.com/barshasantak/prompt-vault/main/images/Prompt-Vault-07.png)
 
 Prompt Vault backs up your library for you:
 
@@ -336,7 +342,7 @@ Good to know:
 
 Prompt Vault keeps a private, **tamper-evident** diary of what happened in your library. It's most useful if you need to know *"has anything been changed behind my back?"*
 
-![Audit](https://raw.githubusercontent.com/barshasantak/prompt-vault/main/images/prompt-vault-07-audit.png)
+![Audit](https://raw.githubusercontent.com/barshasantak/prompt-vault/main/images/Prompt-Vault-08.png)
 
 - Each entry is chained to the one before it with a cryptographic fingerprint (SHA-256). Editing, deleting or reordering any entry breaks the chain.
 - The newest fingerprint is also stored in your Mac's **Keychain** (item *PromptVault.audit*), so even deleting the end of the log, or replacing the whole log with a forged one, is detected.
