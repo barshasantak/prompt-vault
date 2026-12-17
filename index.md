@@ -366,7 +366,7 @@ Prompt Vault keeps a private, **tamper-evident** diary of what happened in your 
 **Reading the result of Verify Log Integrity**
 
 - ✅ *"Chain intact: N entries across M files verified."*: nothing has been altered.
-- ❌ *"Tampering or corruption detected"*: each problem is listed (see [the table in section 18](#verification-findings)).
+- ❌ *"Tampering or corruption detected"*: each problem is listed (see [the table in section 19](#verification-findings)).
 - ⚠️ A warning about a missing **secure checkpoint** means the Keychain marker couldn't be found. The log itself may be fine, but removal of the newest entries can't be ruled out.
 
 > The audit log is **tamper-evident, not tamper-proof**. It reliably reveals changes, but someone with full control of both your files and your Keychain could in theory forge history. For personal use that's the right trade-off.
