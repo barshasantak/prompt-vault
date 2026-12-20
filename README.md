@@ -14,3 +14,5 @@ _Give your prompts the fast, private home they deserve. Write once. Find instant
 ### Architecture
 
 ![prompt-vault](https://raw.githubusercontent.com/barshasantak/prompt-vault/main/assets/architecture.png)
+
+<hr>
