@@ -32,9 +32,6 @@ Crafting a great prompt takes time. Yet too often, the prompts that give you the
 • Anyone who wants a fast, reliable place to store their best prompts and never lose them
  
 
-Give your prompts the fast, private home they deserve.
-Write once. Find instantly. Copy in one click.
-
 _Give your prompts the fast, private home they deserve. Write once. Find instantly. Copy in one click._
 
 
